@@ -1,5 +1,5 @@
 # Netrasaathi (नेत्रसाथी)
-## Universal Voice-First Assistive STEM Learning Platform
+## Voice Assistive STEM Learning Platform
 
 <img width="1917" height="908" alt="Screenshot 2026-12-01 120906" src="https://github.com/user-attachments/assets/9eda1dc1-e115-4df0-9813-7200ba95fc29" />
 
