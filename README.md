@@ -1,9 +1,13 @@
 # Netrasaathi (नेत्रसाथी)
 ## Universal Voice-First Assistive STEM Learning Platform
 
+<img width="1917" height="908" alt="Screenshot 2026-12-01 120906" src="https://github.com/user-attachments/assets/9eda1dc1-e115-4df0-9813-7200ba95fc29" />
+
+Live Link: https://netrasaathi-app.vercel.app/
+
+
 Netrasaathi is an accessible, voice-first web platform engineered for visually, hearing, and physically impaired students. It transforms complex visual study materials (diagrams, flowcharts, graphs, formulas, tables) into structured, spoken audio explanations and synchronized live captions in multiple languages, with hands-free voice commands and zero-hallucination grounded Q&A.
 
----
 
 ## Core Capabilities & Architectural Pillars
 
